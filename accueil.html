@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Accueil - Mon Site</title>
+    <style>
+        /* ----------------- Base ----------------- */
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #1C1C1C; /* gris noir chic */
+            font-family: 'Poppins', sans-serif;
+            color: #E0E0E0; /* texte gris clair */
+            text-align: center;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        /* Animation d'apparition */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ----------------- Titres ----------------- */
+        h1 {
+            font-size: 3em;
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+            color: #FF1493; /* doré chic */
+            text-shadow: 2px 2px 12px rgba(255, 215, 0, 0.3);
+            transition: transform 0.3s ease, text-shadow 0.3s ease;
+        }
+
+        h1:hover {
+            transform: scale(1.05);
+            text-shadow: 2px 2px 20px rgba(255, 215, 0, 0.6);
+        }
+
+        h3 {
+            font-size: 1.6em;
+            margin-bottom: 25px;
+            color: #CCCCCC; /* gris clair doux */
+            letter-spacing: 0.5px;
+        }
+
+        /* ----------------- Paragraphe ----------------- */
+        p {
+            background: rgba(255, 255, 255, 0.08); /* léger contraste sur gris noir */
+            padding: 18px 28px;
+            border-radius: 15px;
+            width: 70%;
+            max-width: 500px;
+            font-size: 1.1em;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+            transition: background 0.3s ease, transform 0.3s ease;
+        }
+
+        p:hover {
+            background: rgba(255, 255, 255, 0.15);
+            transform: translateY(-3px);
+        }
+
+        /* ----------------- Responsive ----------------- */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2.2em;
+            }
+            h3 {
+                font-size: 1.3em;
+            }
+            p {
+                width: 85%;
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Bienvenue sur mon Site</h1>
+    <h3>Je m'appelle <strong>Paule-Inès ATCHADE</strong></h3>
+    <p>Cliquez sur les pages à gauche pour voir le contenu</p>
+</body>
+</html>

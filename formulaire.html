@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formulaire Contact Moderne</title>
+<style>
+    * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #1a1a1a, #3d3d3d);
+        color: #ddd;
+    }
+
+    header {
+        text-align: center;
+        padding: 40px 20px;
+        background: linear-gradient(270deg, #000000, #555555, #000000);
+        color: #fff;
+    }
+
+    header h1 {
+        font-size: 36px;
+        font-weight: bold;
+    }
+
+    main {
+        display: flex;
+        justify-content: center;
+        padding: 50px 20px;
+    }
+
+    form {
+        background-color: #1e1e1e;
+        padding: 40px 30px;
+        border-radius: 20px;
+        width: 100%;
+        max-width: 500px;
+        box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+    }
+
+    fieldset {
+        border: 1px solid #444;
+        border-radius: 12px;
+        padding: 20px;
+        margin-bottom: 25px;
+    }
+
+    legend {
+        padding: 0 10px;
+        font-weight: bold;
+        color: #fff;
+    }
+
+    label {
+        display: block;
+        margin: 10px 0 5px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="number"],
+    select,
+    textarea {
+        width: 100%;
+        padding: 12px;
+        border-radius: 10px;
+        border: 1px solid #444;
+        background-color: #2a2a2a;
+        color: #ddd;
+        font-size: 16px;
+        transition: all 0.3s ease;
+    }
+
+    input::placeholder,
+    textarea::placeholder {
+        color: #aaa;
+    }
+
+    input:focus, select:focus, textarea:focus {
+        border-color: #bbb;
+        outline: none;
+    }
+
+    .options-group {
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+        margin-top: 5px;
+    }
+
+    .options-group label {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        font-weight: normal;
+        cursor: pointer;
+    }
+
+    button {
+        margin-top: 15px;
+        width: 100%;
+        padding: 14px;
+        font-size: 18px;
+        font-weight: bold;
+        color: #fff;
+        background: linear-gradient(90deg, #333, #555);
+        border: none;
+        border-radius: 15px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    button:hover {
+        background: linear-gradient(90deg, #555, #777);
+        transform: translateY(-2px);
+        box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+    }
+
+    @media(max-width:600px){
+        .options-group{
+            flex-direction: column;
+        }
+    }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Contactez-moi 🌑</h1>
+</header>
+
+<main>
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Informations personnelles</legend>
+            <label for="nom">Nom :</label>
+            <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+
+            <label for="prenom">Prénom :</label>
+            <input type="text" id="prenom" name="prenom" placeholder="Votre prénom" required>
+
+            <label for="email">Email :</label>
+            <input type="email" id="email" name="email" placeholder="votre@email.com" required>
+
+            <label for="age">Âge :</label>
+            <input type="number" id="age" name="age" placeholder="Votre âge" min="1" max="120">
+
+            <label for="genre">Genre :</label>
+            <select id="genre" name="genre">
+                <option value="">--Sélectionnez--</option>
+                <option value="feminin">Féminin</option>
+                <option value="masculin">Masculin</option>
+                <option value="autre">Autre</option>
+            </select>
+        </fieldset>
+
+        <fieldset>
+            <legend>Statut</legend>
+            <label>Vous êtes :</label>
+            <div class="options-group">
+                <label><input type="radio" name="statut" value="etudiant"> Étudiant</label>
+                <label><input type="radio" name="statut" value="professionnel"> Professionnel</label>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Centres d’intérêt</legend>
+            <div class="options-group">
+                <label><input type="checkbox" name="interets" value="informatique"> Informatique</label>
+                <label><input type="checkbox" name="interets" value="sport"> Sport</label>
+                <label><input type="checkbox" name="interets" value="lecture"> Lecture</label>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Message</legend>
+            <label for="message">Votre message :</label>
+            <textarea id="message" name="message" rows="4" placeholder="Votre message ici..."></textarea>
+        </fieldset>
+
+        <button type="submit">Envoyer</button>
+    </form>
+</main>
+
+</body>
+</html>

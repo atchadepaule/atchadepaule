@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Accueil - Mon Site</title>
+<style>
+    /* ----------------- Base ----------------- */
+    body {
+        margin: 0;
+        font-family: 'Poppins', sans-serif;
+        background-color: #1C1C1C;
+        color: #E0E0E0;
+    }
+
+    /* ----------------- Conteneur global ----------------- */
+    .container {
+        display: flex;
+        min-height: 100vh;
+    }
+
+    /* ----------------- Menu vertical simple ----------------- */
+    .menu {
+        width: 250px;
+        background: #808080;
+        display: flex;
+        flex-direction: column;
+        padding: 60px 20px;
+        gap: 25px; /* espace entre les liens */
+        border-right: 1px solid #333;
+    }
+
+    .menu a {
+        color: #000000;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1.4em;
+        transition: color 0.3s ease;
+    }
+
+    .menu a.active {
+        color: #FF1493;
+    }
+
+    .menu a:hover {
+        color: #FF1493;
+    }
+
+    /* ----------------- Contenu principal ----------------- */
+    .main-content {
+        flex-grow: 1;
+        padding: 60px;
+        text-align: center;
+    }
+
+    h1 {
+        font-size: 3em;
+        margin-bottom: 10px;
+        letter-spacing: 1px;
+        color: #FFD700;
+        text-shadow: 2px 2px 12px rgba(255, 215, 0, 0.3);
+    }
+
+    h3 {
+        font-size: 1.6em;
+        margin-bottom: 30px;
+        color: #CCCCCC;
+        letter-spacing: 0.5px;
+    }
+
+    p {
+        background: rgba(255, 255, 255, 0.08);
+        padding: 35px 45px;
+        border-radius: 25px;
+        width: 70%;
+        max-width: 500px;
+        margin: 0 auto;
+        font-size: 1.25em;
+        box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+    }
+
+    /* ----------------- Responsive ----------------- */
+    @media (max-width: 800px) {
+        .container {
+            flex-direction: column;
+        }
+        .menu {
+            width: 100%;
+            padding: 40px 20px;
+            border-right: none;
+            border-bottom: 1px solid #333;
+        }
+        .menu a {
+            font-size: 1.3em;
+        }
+        .main-content {
+            padding: 25px;
+        }
+        p {
+            width: 85%;
+            font-size: 1.15em;
+        }
+    }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Menu vertical simple -->
+    <div class="menu">
+        <a href="description.html" class="active">À propos</a>
+        <a href="contact.html">Contact</a>
+        <a href="autres.html">Autres pages</a>
+    </div>
+
+    <!-- Contenu principal -->
+    <div class="main-content">
+        <h1>Bienvenue sur mon Site</h1>
+        <h3>Je m'appelle <strong>Paule-Inès ATCHADE</strong></h3>
+        <p>Cliquez sur les pages à gauche pour voir le contenu</p>
+    </div>
+</div>
+
+</body>
+</html>

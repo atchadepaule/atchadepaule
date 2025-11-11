@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemples de listes</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: #f9f9f9;
+            color: #333;
+            padding: 40px;
+        }
+
+        h2 {
+            color: #222;
+            border-bottom: 2px solid #555;
+            padding-bottom: 8px;
+            margin-top: 40px;
+        }
+
+        p {
+            margin-top: 20px;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        /* ----- Listes non ordonnées ----- */
+        ul {
+            padding-left: 40px;
+            margin-bottom: 20px;
+        }
+
+        ul li {
+            margin: 5px 0;
+            font-size: 16px;
+        }
+
+        ul.cercle {
+            list-style-type: circle;
+        }
+
+        ul.carre {
+            list-style-type: square;
+        }
+
+        ul.rien {
+            list-style-type: none;
+        }
+
+        ul.rien li::before {
+            content: "• "; /* ajouter un petit symbole personnalisé */
+            color: #555;
+        }
+
+        /* ----- Listes ordonnées ----- */
+        ol {
+            padding-left: 40px;
+            margin-bottom: 20px;
+        }
+
+        ol li {
+            margin: 5px 0;
+            font-size: 16px;
+        }
+
+        ol.commence_a_zero {
+            list-style-type: decimal-leading-zero;
+        }
+
+        ol.lettres_minuscules {
+            list-style-type: lower-alpha;
+        }
+
+        ol.chiffres_romains {
+            list-style-type: upper-roman;
+        }
+
+        ol.lettres_grecques {
+            list-style-type: lower-greek;
+        }
+
+        /* Style général pour toutes les listes */
+        ul, ol {
+            background-color: #fff;
+            padding: 15px 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+
+    </style>
+</head>
+<body>
+
+    <h2>Quelques listes non ordonnées</h2> 
+    <p>Liste à puce sans modification (disc) :</p> 
+    <ul> 
+        <li>RMS</li> 
+        <li>RGL</li> 
+        <li>CDM</li> 
+    </ul> 
+
+    <p>Avec circle :</p> 
+    <ul class="cercle"> 
+        <li>EGP</li> 
+        <li>IA</li> 
+        <li>MCM</li> 
+    </ul> 
+
+    <p>Avec square :</p> 
+    <ul class="carre"> 
+        <li>PIGIER BENIN</li> 
+        <li>PIGIER CI</li> 
+        <li>PIGIER FRANCE</li> 
+    </ul> 
+
+    <p>Avec none :</p> 
+    <ul class="rien"> 
+        <li>LICENCE 1</li> 
+        <li>LICENCE 2</li> 
+        <li>LICENCE 3</li> 
+    </ul> 
+
+    <h2>Quelques listes ordonnées</h2> 
+    <p>Liste ordonnée sans modification :</p>  
+    <ol> 
+        <li>Un</li> 
+        <li>Deux</li> 
+        <li>Trois</li> 
+        <li>Quatre</li> 
+    </ol> 
+
+    <p>Avec decimal-leading-zero :</p> 
+    <ol class="commence_a_zero"> 
+        <li>Un</li> 
+        <li>Deux</li> 
+        <li>Trois</li> 
+        <li>Quatre</li> 
+    </ol> 
+
+    <p>Avec lower-alpha :</p> 
+    <ol class="lettres_minuscules"> 
+        <li>Un</li> 
+        <li>Deux</li> 
+        <li>Trois</li> 
+        <li>Quatre</li> 
+    </ol> 
+
+    <p>Avec upper-roman :</p> 
+    <ol class="chiffres_romains"> 
+        <li>Un</li> 
+        <li>Deux</li> 
+        <li>Trois</li> 
+        <li>Quatre</li> 
+    </ol> 
+
+    <p>Avec lower-greek :</p>  
+    <ol class="lettres_grecques"> 
+        <li>Un</li> 
+        <li>Deux</li> 
+        <li>Trois</li> 
+        <li>Quatre</li> 
+    </ol> 
+
+</body>
+</html>

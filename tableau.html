@@ -1,0 +1,139 @@
+
+
+
+    <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemples de listes</title>
+    <style>
+/* Style global */
+body {
+    font-family: "Poppins", sans-serif;
+    background:#1a1a1a ;
+    margin: 0;
+    padding: 40px;
+    color: #333;
+}
+
+/* Style général des tableaux */
+table {
+    border-collapse: collapse;
+    margin: 40px auto;
+    width: 40%;
+    max-width: 500px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Bordures internes */
+table, th, td {
+    border: 2px solid #ddd;
+}
+
+/* Cellules */
+th, td {
+    padding: 12px;
+    text-align: center;
+    font-weight: 500;
+}
+
+/* En-têtes de tableau */
+thead {
+    background: linear-gradient(90deg, #673ab7, #512da8);
+    color: white;
+    font-weight: 600;
+}
+
+/* Alternance de couleur dans les lignes */
+tbody tr:nth-child(even) {
+    background-color: #f3f0ff;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #ebe6ff;
+}
+
+/* Effet au survol */
+tbody tr:hover {
+    background-color: #d9ceff;
+    transition: 0.3s ease;
+}
+
+/* Texte diagonal */
+.diag {
+    transform: rotate(-45deg);
+    transform-origin: center;
+    color: #ffffff;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Texte vertical */
+.verticale {
+    transform: rotate(-90deg);
+    transform-origin: center;
+    color: #ffffff;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+/* Petit style pour que les tableaux soient bien espacés */
+table + table {
+    margin-top: 60px;
+
+    </style>
+</head>
+<body>
+
+
+    <table table border="1" width="30%" height="100">
+
+        <thead>
+            <th colspan="2">RGL1</th>
+
+        </thead>
+        <TBody>
+            <tr>
+                <td>RGL2</td>
+                
+                <td class="diag">RGL3</td>
+            </tr>
+        </TBody>
+    
+    </table>
+    <table>
+       
+            
+             <tr>
+                <td rowspan="2" class="verticale">RMS1</td>
+                <td>RMS2</td>
+            </tr>
+            <tr>
+                <th>RMS3</th>
+            </tr>
+            
+       
+    </table>
+    <table>
+        <thead>
+            <th colspan="3">A</th>
+        </thead>
+        <tbody>
+            <tr>
+                <td rowspan="2">B</td>
+                <td colspan="2">C</td>
+            </tr>
+            <tr>
+                <td>D</td>
+                <td>E</td>
+            </tr>
+        </tbody>
+        
+    </table>
+</body>
+</html>
+
